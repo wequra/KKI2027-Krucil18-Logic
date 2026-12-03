@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>asv_fsm</name>
+  <version>0.1.0</version>
+  <description>Modular C++17 Finite State Machine (Level-1, Level-2A/2B, Command Mux &amp; T200 Differential Mixer) for ASV Dagozilla KKI 2027</description>
+  <maintainer email="programming@dagozilla.id">Tim Dagozilla Kru 18</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>mavros_msgs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

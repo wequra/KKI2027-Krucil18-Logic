@@ -1,0 +1,15 @@
+asv_fsm_node:
+  ros__parameters:
+    # Misi KKI 2027
+    total_buoy_pairs: 10
+    max_run_seconds: 1200.0
+    course_layout: "A"            # "A" = belok kiri (-90 deg), "B" = belok kanan (+90 deg)
+    pause_on_penalty_reset: true  # Jika penalti > 5, pause dulu untuk reposisi ke START
+
+    # Safety Hardware (Wiring_Bergambar_ASV_2027 v6)
+    min_battery_voltage_v: 13.6   # LiPo 4S Zeee 9000mAh via PM06 V2 (3.4V/cell)
+    max_drybox_temp_c: 65.0       # Sensor suhu DS18B20 pada GPIO Jetson Orin Nano
+
+    # Vision Stereo Depth (OAK-D Lite USB 3.0)
+    pass_depth_threshold_m: 2.2   # Jarak stereo mulai masuk PASSING (meter)
+    dock_contact_depth_m: 0.85    # Jarak stereo kontak docking (meter)

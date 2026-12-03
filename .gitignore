@@ -1,0 +1,14 @@
+# Build directories
+/build/
+/install/
+/log/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
