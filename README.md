@@ -1,3 +1,12 @@
+## Arsitektur Dual-Repository ASV KKI 2027 (Kru 18 Dagozilla)
+
+| Repository | Cakupan | Tautan |
+| :--- | :--- | :--- |
+| **Onboard Logic & CV (Repo Ini)** | ROS 2 / MAVROS (`asv_fsm`) & Model Computer Vision (`cv/`) | `<link-repo-logic>` |
+| **Web Monitoring GCS** | Front-End React Dashboard & Back-End FastAPI (`backend/`) | `<link-repo-web>` |
+
+---
+
 # KKI2027-Krucil18-Logic — ASV Dagozilla C++17 FSM Stack
 
 Repositori logika misi & Finite State Machine (FSM) berbasis **C++17** untuk **ASV Dagozilla — KKI 2027**.

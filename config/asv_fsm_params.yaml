@@ -7,7 +7,7 @@ asv_fsm_node:
     pause_on_penalty_reset: true  # Jika penalti > 5, pause dulu untuk reposisi ke START
 
     # Safety Hardware (Wiring_Bergambar_ASV_2027 v6)
-    min_battery_voltage_v: 13.6   # LiPo 4S Zeee 9000mAh via PM06 V2 (3.4V/cell)
+    min_battery_voltage_v: 14.0   # Sinkron dengan BATT_CRT_VOLT=14.0 (Pin Plan v3, LiPo 4S)
     max_drybox_temp_c: 65.0       # Sensor suhu DS18B20 pada GPIO Jetson Orin Nano
 
     # Vision Stereo Depth (OAK-D Lite USB 3.0)

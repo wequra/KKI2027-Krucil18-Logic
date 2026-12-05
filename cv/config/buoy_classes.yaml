@@ -1,0 +1,13 @@
+# Konfigurasi deteksi buoy & target misi ASV KKI 2027 (OAK-D Lite + YOLO)
+model:
+  default_weights: "cv/weights/best.pt"
+  imgsz: 640
+  conf_threshold: 0.45
+  iou_threshold: 0.50
+  target_fps: 20
+
+names:
+  0: red_buoy
+  1: green_buoy
+  2: blue_buoy
+  3: yellow_buoy
